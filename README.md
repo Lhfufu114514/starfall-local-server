@@ -203,3 +203,5 @@ MIT，见 [LICENSE](LICENSE)。
 | [artifacts/README.md](artifacts/README.md) | 产物目录说明 |
 
 **四步闭环**：建 issue（填输入/输出/验收/截止）→ 执行 → 产物进 `artifacts/` 并给 issue 加 `待验收` → 主控验收合入或退回。
+
+> **接手 Issues 看这里 → [docs/README_如何接手Issues.md](docs/README_如何接手Issues.md)**（5 分钟说明：认领 / 产出 / 交产物 / 验收）
