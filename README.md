@@ -186,3 +186,20 @@ assets/                进度长图
 ## License
 
 MIT，见 [LICENSE](LICENSE)。
+
+
+---
+
+## 协作方式（2026-12 起）
+
+本项目采用**单主控调度**：所有任务先建 Issue 才能开工，产物统一进 `artifacts/`，主控验收后合入。
+
+| 文档 | 作用 |
+|---|---|
+| [docs/issues_ledger.md](docs/issues_ledger.md) | **任务台账**（全部 issue + 里程碑 + 状态） |
+| [docs/协作优化方案.md](docs/协作优化方案.md) | 协作机制方案原文 |
+| [docs/产物命名规范.md](docs/产物命名规范.md) | 产物命名与提交自检 |
+| [docs/prompt模板库.md](docs/prompt模板库.md) | 四类任务的统一 prompt（保证不同模型输出可合并） |
+| [artifacts/README.md](artifacts/README.md) | 产物目录说明 |
+
+**四步闭环**：建 issue（填输入/输出/验收/截止）→ 执行 → 产物进 `artifacts/` 并给 issue 加 `待验收` → 主控验收合入或退回。
