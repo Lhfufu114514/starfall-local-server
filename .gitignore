@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.log
+
+# 抓包/本地数据（可能含个人信息，别提交）
+capture/
+*.pcap
+stream.jsonl
+upstream.json
+*.dsp
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
