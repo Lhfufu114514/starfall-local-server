@@ -44,7 +44,7 @@
 | `docs/battle_flow.md` + `captures/battle_sample_20261207/` | 1501→1502→1901→1503→1902 真实二进制 | `rules/synthetic_v1.py` 的真实样本对照 |
 | `tools/export_schema_for_core.py` + `data/schema_full.py` | 从 proto 生成他们 `Field/Schema/SCHEMAS/COMMANDS` 结构 | **本次新增，可直接替换 schema.py** |
 
-已跑通：`python tools/export_schema_for_core.py` → `data/schema_full.py`（265,160 B，1,086 message / 3,134 字段 / 717 命令），`SCHEMAS`/`COMMANDS`/`Field` 三个符号与他们同名同构，`Head` 字段 14/14 校验通过。
+已跑通：`python tools/export_schema_for_core.py` → `data/schema_full.py`（256,937 B，1,086 message / 3,134 字段 / 717 命令），`SCHEMAS`/`COMMANDS`/`Field` 三个符号与他们同名同构，`Head` 字段 14/14 校验通过。
 
 ## 3. 他们更规范、我方应对齐的部分
 
@@ -78,7 +78,7 @@ docs/STATE.md / evidence/        <--  notes/RESUME.md + docs/对接文档_进度
 
 ## 6. 本次落地动作
 
-- [x] `tools/export_schema_for_core.py`（生成器）+ `data/schema_full.py`（产物，265,160 B）
+- [x] `tools/export_schema_for_core.py`（生成器）+ `data/schema_full.py`（产物，256,937 B）
 - [x] `Head` 14 字段脚本校验（与对方 `schema.py` 逐号比对）
 - [x] `AGENTS.md` / `CORRECTIONS.md` / `STATE.md`
 - [x] `.github/ISSUE_TEMPLATE/{bug,feature}.yml` / `pull_request_template.md` / `CODEOWNERS`
