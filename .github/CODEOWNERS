@@ -1,0 +1,6 @@
+# 共享实现文件一人负责；改这些路径需要对应负责人 review
+*                       @Lhfufu114514
+/proto/                 @Lhfufu114514
+/docs/PROTOCOL.md       @Lhfufu114514
+/docs/message_map.csv   @Lhfufu114514
+/server/                @Lhfufu114514

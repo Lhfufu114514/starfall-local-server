@@ -18,6 +18,10 @@
 
 - 8 字节头，全大端。
 - `len` 是**整条 msg 的长度**（不是 body 长度）。
+- **等价写法（推荐）**：`struct ">II"` = `(len, cmd)`。上面 `u16 0 | u16 len | u16 0 | u16 cmd`
+  与 `u32 len | u32 cmd` 在 `len < 65536 && cmd < 65536` 时产生**完全相同的 8 字节**；
+  星落实测 `len ≤ 4053`、`cmd ≤ 10504`，两种描述一直都对。与 `luckyking232` 仓库
+  `protocol/frame.py` 的 `>II` 已核对一致，详见 `docs/对齐报告_luckyking232.md` §1.1。
 - `msg = { 1: { 1: cmd, 3: seq }, 2: body }`
   - `msg.1.1` = 命令号，`msg.1.3` = 递增序号，`msg.2` = 业务 body。
 - 应答头：`msg.1 = { 1: resp_cmd, 4: ret_code }`；`resp_cmd = cmd + 100000`。

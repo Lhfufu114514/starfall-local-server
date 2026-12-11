@@ -1,0 +1,33 @@
+name: 缺陷报告
+description: 协议/服务端/工具在对齐或实测中出错
+labels: ["类型: 缺陷"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        报缺陷前先看 `STATE.md` 与 `docs/known_issues.md`，避免重复。
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象
+      description: 一句话说清哪里不对；贴最小复现命令。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 证据
+      description: 帧十六进制 / 日志行 / 测试输出；没有证据请写「未验证」。
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: 证据等级
+      options:
+        - 抓到包（未复现）
+        - 服务端本地跑通
+        - 客户端认账（进入下一界面）
+        - 真机可玩
+    validations:
+      required: true

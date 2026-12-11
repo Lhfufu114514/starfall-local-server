@@ -1,0 +1,29 @@
+name: 功能 / 命令实现
+description: 新增一条命令应答、一个领域规则或一个工具
+labels: ["类型: 功能"]
+body:
+  - type: input
+    id: cmd
+    attributes:
+      label: 命令号
+      description: 请求号；应答 = 请求号 + 100000
+      placeholder: "例如 101402"
+  - type: textarea
+    id: expect
+    attributes:
+      label: 期望行为
+      description: 客户端应看到什么；对应 body 字段路径。
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 真实样本或合成样本
+      description: 优先贴真实应答十六进制；没有就用合成样本并标注。
+  - type: textarea
+    id: verify
+    attributes:
+      label: 验收
+      description: 怎么算完成（测试名 / 界面 / 日志行）。
+    validations:
+      required: true
